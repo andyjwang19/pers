@@ -18,7 +18,12 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         {(pathname === '/art' || pathname === '/engineering') && <Dot />}
       </Link>
       {isEngineering ? (
-        <span className="absolute z-20 text-4xl leading-none p-[3px] top-0 right-0 line-through cursor-default select-none">resume</span>
+        <span className="group absolute z-20 text-4xl leading-none p-[3px] top-0 right-0 line-through cursor-default select-none">
+          resume
+          <span className="hidden group-hover:block absolute top-full right-0 mt-1 whitespace-nowrap bg-black text-white text-sm leading-none no-underline px-2 py-1.5 [text-decoration:none]">
+            not giving that away so easy!
+          </span>
+        </span>
       ) : (
         <Link to="/art/works" className={`${navClass} top-0 right-0`}>
           {pathname === '/art/works' && <Dot />}

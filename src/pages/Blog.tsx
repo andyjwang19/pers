@@ -4,15 +4,8 @@ const size = '42vh'
 const navClass =
   'absolute z-20 text-4xl leading-none p-[3px] hover:text-white hover:bg-black cursor-pointer flex items-baseline gap-1'
 
-const posts = [
-  { title: 'Notes on painting a blue pot', date: 'Nov 28, 2026', excerpt: 'I spent three afternoons chasing the light on a ceramic pot and learned that' },
-  { title: 'Why I keep building small things', date: 'Nov 14, 2026', excerpt: 'Every few weeks I start a tiny project with no goal other than finishing it and' },
-  { title: 'Product engineering at a startup', date: 'Oct 30, 2026', excerpt: 'The best part of being early is that the distance between an idea and a user is' },
-  { title: 'Growing flowers on a shirt', date: 'Oct 12, 2026', excerpt: 'The video started as a way to document the process, but somewhere along the way' },
-  { title: 'Living in New York, a year in', date: 'Sep 25, 2026', excerpt: 'There is a particular kind of tired that comes from walking everywhere, and' },
-  { title: 'What I learned shipping AI features', date: 'Sep 3, 2026', excerpt: 'Evals are boring until the day one of them catches a regression you would have' },
-  { title: 'A short guide to oil paint', date: 'Aug 17, 2026', excerpt: 'Start with fewer colors than you think you need, then mix everything from' },
-  { title: 'Spring show recap', date: 'Jul 21, 2026', excerpt: 'Performing in front of friends is terrifying and wonderful in roughly equal parts and' },
+const posts: { title: string; date?: string; excerpt?: string }[] = [
+  { title: 'Jenůfa Met Opera Closing Night Review' },
 ]
 
 export default function Blog() {
@@ -41,8 +34,8 @@ export default function Blog() {
             {posts.map((post) => (
               <li key={post.title}>
                 <h2 className="text-sm leading-snug">{post.title}</h2>
-                <div className="text-xs opacity-60">{post.date}</div>
-                <p className="text-xs italic mt-1">{post.excerpt}...</p>
+                {post.date && <div className="text-xs opacity-60">{post.date}</div>}
+                {post.excerpt && <p className="text-xs italic mt-1">{post.excerpt}...</p>}
               </li>
             ))}
           </ul>
