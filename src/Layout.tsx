@@ -12,10 +12,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="min-h-screen bg-white relative flex items-center justify-center p-[100px]">
-      {isEngineering && (
-        <Link to="/" className={`${navClass} text-2xl`} style={{ position: 'absolute', top: '2.5rem', left: 0 }}>{'<'}</Link>
-      )}
-      <Link to={isEngineering ? '/engineering' : '/art'} className={`${navClass} top-0 left-0`}>
+      <Link to={isEngineering ? '/' : '/art'} className={`${navClass} text-2xl`} style={{ position: 'absolute', top: '2.5rem', left: 0 }}>{'<'}</Link>
+      <Link to={isEngineering ? '/engineering' : '/'} className={`${navClass} top-0 left-0`}>
         {isEngineering ? 'andy wang engineering' : 'andy wang'}
         {(pathname === '/art' || pathname === '/engineering') && <Dot />}
       </Link>
