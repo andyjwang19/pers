@@ -19,7 +19,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       </Link>
       <Link to={isEngineering ? '/engineering/work' : '/art/works'} className={`${navClass} top-0 right-0`}>
         {(pathname === '/art/works' || pathname.startsWith('/engineering/work')) && <Dot />}
-        {isEngineering ? 'resume' : 'works'}
+        {isEngineering ? <span className="line-through">resume</span> : 'works'}
       </Link>
       {!isEngineering && (
         <Link to="/art/about" className={`${navClass} bottom-0 left-0`}>
@@ -27,12 +27,14 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           {pathname === '/art/about' && <Dot />}
         </Link>
       )}
+      {/* TODO: re-enable projects link
       {isEngineering && (
         <Link to="/engineering/projects" className={`${navClass} bottom-0 right-0`}>
           {pathname.startsWith('/engineering/projects') && <Dot />}
           projects
         </Link>
       )}
+      */}
       {children}
     </div>
   )
