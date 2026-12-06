@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router-dom'
 
-const navClass = 'absolute text-4xl leading-none p-[3px] hover:text-white hover:bg-black cursor-pointer flex items-center gap-1'
+const navClass = 'absolute text-4xl leading-none p-[3px] hover:text-white hover:bg-black cursor-pointer flex items-baseline gap-1'
 
 function Dot() {
   return <span className="w-2 h-2 rounded-full bg-black inline-block flex-shrink-0" />
@@ -29,10 +29,12 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           {pathname === '/art/about' && <Dot />}
         </Link>
       )}
-      <Link to={isEngineering ? '/engineering/projects' : '/engineering'} className={`${navClass} bottom-0 right-0`}>
-        {pathname.startsWith('/engineering/projects') && <Dot />}
-        {isEngineering ? 'projects' : 'engineering'}
-      </Link>
+      {isEngineering && (
+        <Link to="/engineering/projects" className={`${navClass} bottom-0 right-0`}>
+          {pathname.startsWith('/engineering/projects') && <Dot />}
+          projects
+        </Link>
+      )}
       {children}
     </div>
   )
