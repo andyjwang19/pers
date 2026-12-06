@@ -8,10 +8,12 @@ export default function Splash() {
       <div className="flex flex-col items-center gap-4">
         <Link to="/engineering" className={linkClass}>andy wang</Link>
         <div className="relative flex items-center justify-center" style={{ height: '35vh', width: '35vh' }}>
-          <Link to="/personal" className={`${linkClass} absolute right-full mr-8 whitespace-nowrap`}>personal</Link>
-          <img
-            src={`${import.meta.env.BASE_URL}afternoon_sq.png`}
-            alt="Afternoon"
+          <video
+            src={`${import.meta.env.BASE_URL}GrowingFlowers_last4min_compressed.mp4`}
+            autoPlay
+            loop
+            muted
+            playsInline
             style={{ height: '35vh', width: 'auto' }}
           />
           <Link to="/art" className={`${linkClass} absolute left-full ml-8 whitespace-nowrap`}>art</Link>
