@@ -3,6 +3,7 @@ export type ArtWork = {
   year?: string
   medium?: string
   images: string[]
+  video?: string
   description?: string
   url?: string
 }
@@ -14,6 +15,13 @@ export const artWorks: ArtWork[] = [
     medium: 'Performance',
     images: ['tugofwar1.jpg', 'tugofwar2.jpg', 'tugofwar3.jpg', 'tugofwar4.jpg'],
     description: 'Rope, scissors, cloth.',
+  },
+  {
+    title: 'Growing Flowers',
+    year: '2024',
+    medium: 'Video',
+    images: ['growingflowers.jpg'],
+    video: 'GrowingFlowers_last4min_compressed.mp4',
   },
   {
     title: 'Process',
