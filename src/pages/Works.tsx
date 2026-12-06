@@ -59,12 +59,18 @@ export default function Works() {
               maxHeight: 'calc(100vh - 80px)',
             }}
           >
-            <div className="overflow-y-auto min-h-0 flex flex-col gap-2 p-2">
+            <div className="overflow-y-auto min-h-0 flex flex-col gap-8 p-10">
               {open.images.map((img) => (
-                <img key={img} src={imgSrc(img)} alt={open.title} className="block w-full h-auto" />
+                <img
+                  key={img}
+                  src={imgSrc(img)}
+                  alt={open.title}
+                  className={open.images.length === 1 ? 'block h-auto w-auto max-w-full mx-auto object-contain' : 'block w-full h-auto'}
+                  style={open.images.length === 1 ? { maxHeight: 'calc(100vh - 80px - 160px - 16px - 74px)' } : undefined}
+                />
               ))}
             </div>
-            <div className="flex items-baseline justify-between gap-4 border-t-8 border-black px-3 py-2">
+            <div className="flex items-baseline justify-between gap-4 border-t-8 border-black px-10 py-5">
               <span className="text-lg leading-tight">
                 {open.title}
                 {open.year && ` (${open.year})`}
