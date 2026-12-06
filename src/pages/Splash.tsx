@@ -10,7 +10,7 @@ export default function Splash() {
         <div className="relative flex items-center justify-center" style={{ height: '35vh', width: '35vh' }}>
           <Link to="/personal" className={`${linkClass} absolute right-full mr-8 whitespace-nowrap`}>personal</Link>
           <img
-            src="/afternoon_sq.png"
+            src={`${import.meta.env.BASE_URL}afternoon_sq.png`}
             alt="Afternoon"
             style={{ height: '35vh', width: 'auto' }}
           />
