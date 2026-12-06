@@ -4,6 +4,7 @@ import Layout from './Layout'
 import Splash from './pages/Splash'
 import Home from './pages/Home'
 import Blog from './pages/Blog'
+import Works from './pages/Works'
 import About from './pages/About'
 import Engineering from './pages/Engineering'
 import WorkExperience from './pages/WorkExperience'
@@ -21,7 +22,7 @@ export default function App() {
           <Route path="/blog" element={<Blog />} />
           <Route path="/art" element={<Home />} />
           <Route path="/art/about" element={<Layout><About /></Layout>} />
-          <Route path="/art/works" element={<Layout><div /></Layout>} />
+          <Route path="/art/works" element={<Layout><Works /></Layout>} />
           <Route path="/engineering" element={<Layout><Engineering /></Layout>} />
           <Route path="/engineering/work" element={<Layout><WorkExperience /></Layout>} />
           <Route path="/engineering/projects" element={<Layout><PassionProjects /></Layout>} />
