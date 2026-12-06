@@ -17,10 +17,14 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         {isEngineering ? 'andy wang engineering' : 'andy wang'}
         {(pathname === '/art' || pathname === '/engineering') && <Dot />}
       </Link>
-      <Link to={isEngineering ? '/engineering/work' : '/art/works'} className={`${navClass} top-0 right-0`}>
-        {(pathname === '/art/works' || pathname.startsWith('/engineering/work')) && <Dot />}
-        {isEngineering ? <span className="line-through">resume</span> : 'works'}
-      </Link>
+      {isEngineering ? (
+        <span className="absolute text-4xl leading-none p-[3px] top-0 right-0 line-through cursor-default select-none">resume</span>
+      ) : (
+        <Link to="/art/works" className={`${navClass} top-0 right-0`}>
+          {pathname === '/art/works' && <Dot />}
+          works
+        </Link>
+      )}
       {!isEngineering && (
         <Link to="/art/about" className={`${navClass} bottom-0 left-0`}>
           about
