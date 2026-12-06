@@ -1,4 +1,4 @@
-import { createContext, useContext, useLayoutEffect, useState, type RefObject } from 'react'
+import { createContext, useContext, useLayoutEffect, useRef, useState, type RefObject } from 'react'
 import { useLocation } from 'react-router-dom'
 
 export const VideoSlotContext = createContext<RefObject<HTMLDivElement | null> | null>(null)
@@ -15,6 +15,19 @@ export default function SharedVideo() {
   const slotRef = useVideoSlotRef()
   const location = useLocation()
   const [rect, setRect] = useState<Rect | null>(null)
+  const videoRef = useRef<HTMLVideoElement>(null)
+
+  const visible = rect !== null
+  useLayoutEffect(() => {
+    const v = videoRef.current
+    if (!v) return
+    if (visible) {
+      v.play().catch(() => {})
+    } else {
+      v.pause()
+      v.currentTime = 0
+    }
+  }, [visible])
 
   useLayoutEffect(() => {
     function measure() {
@@ -43,6 +56,7 @@ export default function SharedVideo() {
 
   return (
     <video
+      ref={videoRef}
       src={`${import.meta.env.BASE_URL}GrowingFlowers_last4min_compressed.mp4`}
       autoPlay
       loop

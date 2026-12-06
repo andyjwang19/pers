@@ -3,6 +3,7 @@ import { useRef } from 'react'
 import Layout from './Layout'
 import Splash from './pages/Splash'
 import Home from './pages/Home'
+import Blog from './pages/Blog'
 import About from './pages/About'
 import Engineering from './pages/Engineering'
 import WorkExperience from './pages/WorkExperience'
@@ -17,6 +18,7 @@ export default function App() {
       <VideoSlotContext.Provider value={slotRef}>
         <Routes>
           <Route path="/" element={<Splash />} />
+          <Route path="/blog" element={<Blog />} />
           <Route path="/art" element={<Home />} />
           <Route path="/art/about" element={<Layout><About /></Layout>} />
           <Route path="/art/works" element={<Layout><div /></Layout>} />
