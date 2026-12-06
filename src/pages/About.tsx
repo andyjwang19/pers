@@ -5,7 +5,7 @@ export default function About() {
       style={{ maxWidth: 'calc(100vw - 200px)', maxHeight: 'calc(100vh - 200px)' }}
     >
       <img
-        src="/springshow_p1.png"
+        src={`${import.meta.env.BASE_URL}springshow_p1.png`}
         alt="2024 spring show"
         className="rounded-3xl w-full h-full object-contain"
         style={{ maxWidth: 'calc(100vw - 200px)', maxHeight: 'calc(100vh - 200px)' }}

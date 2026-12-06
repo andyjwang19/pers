@@ -14,7 +14,8 @@ export default function Splash() {
             loop
             muted
             playsInline
-            style={{ height: '35vh', width: 'auto' }}
+            className="object-cover"
+            style={{ height: '35vh', width: '35vh' }}
           />
           <Link to="/art" className={`${linkClass} absolute left-full ml-8 whitespace-nowrap`}>art</Link>
         </div>

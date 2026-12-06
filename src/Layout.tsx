@@ -21,15 +21,17 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       </Link>
       <Link to={isEngineering ? '/engineering/work' : '/art/works'} className={`${navClass} top-0 right-0`}>
         {(pathname === '/art/works' || pathname.startsWith('/engineering/work')) && <Dot />}
-        {isEngineering ? 'work experience' : 'works'}
+        {isEngineering ? 'resume' : 'works'}
       </Link>
-      <Link to={isEngineering ? '/art' : '/art/about'} className={`${navClass} bottom-0 left-0`}>
-        {isEngineering ? 'art' : 'about'}
-        {pathname === '/art/about' && <Dot />}
-      </Link>
+      {!isEngineering && (
+        <Link to="/art/about" className={`${navClass} bottom-0 left-0`}>
+          about
+          {pathname === '/art/about' && <Dot />}
+        </Link>
+      )}
       <Link to={isEngineering ? '/engineering/projects' : '/engineering'} className={`${navClass} bottom-0 right-0`}>
         {pathname.startsWith('/engineering/projects') && <Dot />}
-        {isEngineering ? 'passion projects' : 'engineering'}
+        {isEngineering ? 'projects' : 'engineering'}
       </Link>
       {children}
     </div>
