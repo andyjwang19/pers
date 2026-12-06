@@ -1,4 +1,4 @@
-import { createContext, useContext, useLayoutEffect, useRef, useState, type RefObject } from 'react'
+import { createContext, useContext, useLayoutEffect, useState, type RefObject } from 'react'
 import { useLocation } from 'react-router-dom'
 
 export const VideoSlotContext = createContext<RefObject<HTMLDivElement | null> | null>(null)
