@@ -54,6 +54,7 @@ export const artWorks: ArtWork[] = [
   },
   {
     title: 'MIC Brand Refresh',
+    year: '2022',
     medium: 'Graphic design',
     images: ['mic1.jpg', 'mic2.jpg', 'mic3.jpg'],
     description:
@@ -62,46 +63,55 @@ export const artWorks: ArtWork[] = [
   },
   {
     title: 'Baci Brand Design',
+    year: '2022',
     medium: 'Graphic design',
     images: ['baci.jpg'],
     description: 'Logo and uniform for the Baci supper club, playful while taking things very seriously.',
   },
   {
     title: 'Graphic Design Portfolio Zine',
+    year: '2022',
     medium: 'Graphic design',
     images: ['portfoliozine.jpg'],
     description: 'A zine designed to present my graphic work with more intention than a folder of loose files.',
   },
   {
     title: 'Lunar New Year Poster',
+    year: '2023',
     medium: 'Graphic design',
     images: ['lnyposter.jpg'],
     description: 'A maximalist poster, simultaneously sensorily overwhelming and cohesive.',
   },
   {
     title: 'Got Milk? Poster',
+    year: '2022',
     medium: 'Graphic design',
     images: ['gotmilk.jpg'],
     description: 'An exercise in logo-making and illustrative design.',
   },
   {
     title: 'Artist Lineup',
+    year: '2022',
     images: ['artist-lineup.jpg'],
   },
   {
     title: 'Ratrock: Looking for Artists',
+    year: '2022',
     images: ['ratrock-looking-for-artists.jpg'],
   },
   {
     title: 'Ratrock Ratvice',
+    year: '2022',
     images: ['ratrock-ratvice.jpg'],
   },
   {
     title: 'Music Industry Club Artist Showcase',
+    year: '2022',
     images: ['mic-artist-showcase.jpg'],
   },
   {
     title: 'Artist Showcase Poster',
+    year: '2022',
     images: ['artist-showcase-poster.jpg'],
   },
 ]
