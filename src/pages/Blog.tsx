@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
 
 const size = '60vh'
+const navClass =
+  'absolute z-20 text-4xl leading-none p-[3px] hover:text-white hover:bg-black cursor-pointer flex items-baseline gap-1'
 
 const posts = [
   { title: 'Notes on painting a blue pot', date: 'Nov 28, 2026', excerpt: 'I spent three afternoons chasing the light on a ceramic pot and learned that' },
@@ -18,9 +20,14 @@ export default function Blog() {
     <div className="min-h-screen bg-white relative flex items-center justify-center">
       <Link
         to="/"
-        className="absolute top-0 left-0 text-2xl leading-none p-[3px] hover:text-white hover:bg-black cursor-pointer"
+        className={`${navClass} text-2xl`}
+        style={{ position: 'absolute', top: '2.5rem', left: 0, zIndex: 20 }}
       >
         {'<'}
+      </Link>
+      <Link to="/" className={`${navClass} top-0 left-0`}>
+        andy wang blog
+        <span className="w-2 h-2 rounded-full bg-black inline-block flex-shrink-0" />
       </Link>
       <div className="flex items-stretch gap-12" style={{ height: size }}>
         <img
