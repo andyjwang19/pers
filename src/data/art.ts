@@ -1,7 +1,7 @@
 export type ArtWork = {
   title: string
-  year: string
-  medium: string
+  year?: string
+  medium?: string
   images: string[]
   description?: string
   url?: string
@@ -44,5 +44,57 @@ export const artWorks: ArtWork[] = [
     year: '2024',
     medium: 'Oil paint on canvas',
     images: ['untitled1.jpg'],
+  },
+  {
+    title: 'MIC Brand Refresh',
+    medium: 'Graphic design',
+    images: ['mic1.jpg', 'mic2.jpg', 'mic3.jpg'],
+    description:
+      'Brand identity refresh for Music Industry at Columbia, as Design Director: a new set of colors, fonts, and design styles.',
+    url: 'https://www.instagram.com/musicindustrycolumbia/',
+  },
+  {
+    title: 'Baci Brand Design',
+    medium: 'Graphic design',
+    images: ['baci.jpg'],
+    description: 'Logo and uniform for the Baci supper club, playful while taking things very seriously.',
+  },
+  {
+    title: 'Graphic Design Portfolio Zine',
+    medium: 'Graphic design',
+    images: ['portfoliozine.jpg'],
+    description: 'A zine designed to present my graphic work with more intention than a folder of loose files.',
+  },
+  {
+    title: 'Lunar New Year Poster',
+    medium: 'Graphic design',
+    images: ['lnyposter.jpg'],
+    description: 'A maximalist poster, simultaneously sensorily overwhelming and cohesive.',
+  },
+  {
+    title: 'Got Milk? Poster',
+    medium: 'Graphic design',
+    images: ['gotmilk.jpg'],
+    description: 'An exercise in logo-making and illustrative design.',
+  },
+  {
+    title: 'Artist Lineup',
+    images: ['artist-lineup.jpg'],
+  },
+  {
+    title: 'Ratrock: Looking for Artists',
+    images: ['ratrock-looking-for-artists.jpg'],
+  },
+  {
+    title: 'Ratrock Ratvice',
+    images: ['ratrock-ratvice.jpg'],
+  },
+  {
+    title: 'Music Industry Club Artist Showcase',
+    images: ['mic-artist-showcase.jpg'],
+  },
+  {
+    title: 'Artist Showcase Poster',
+    images: ['artist-showcase-poster.jpg'],
   },
 ]

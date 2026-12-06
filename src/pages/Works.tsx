@@ -25,11 +25,11 @@ export default function Works() {
 
   return (
     <>
-      <div
-        className="overflow-y-auto"
-        style={{ width: 'min(960px, calc(100vw - 200px))', height: 'calc(100vh - 200px)' }}
-      >
-        <div className="columns-3 gap-4">
+      <div className="fixed inset-0 z-10 overflow-y-auto">
+        <div
+          className="columns-3 gap-4 mx-auto"
+          style={{ width: 'min(960px, calc(100vw - 200px))', paddingTop: '100px', paddingBottom: '100px' }}
+        >
           {artWorks.map((work) => (
             <button
               key={work.title}

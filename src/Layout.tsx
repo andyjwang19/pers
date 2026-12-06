@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router-dom'
 
-const navClass = 'absolute text-4xl leading-none p-[3px] hover:text-white hover:bg-black cursor-pointer flex items-baseline gap-1'
+const navClass = 'absolute z-20 text-4xl leading-none p-[3px] hover:text-white hover:bg-black cursor-pointer flex items-baseline gap-1'
 
 function Dot() {
   return <span className="w-2 h-2 rounded-full bg-black inline-block flex-shrink-0" />
@@ -12,13 +12,13 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="min-h-screen bg-white relative flex items-center justify-center p-[100px]">
-      <Link to={isEngineering ? '/' : '/art'} className={`${navClass} text-2xl`} style={{ position: 'absolute', top: '2.5rem', left: 0 }}>{'<'}</Link>
+      <Link to={isEngineering ? '/' : '/art'} className={`${navClass} text-2xl`} style={{ position: 'absolute', top: '2.5rem', left: 0, zIndex: 20 }}>{'<'}</Link>
       <Link to={isEngineering ? '/engineering' : '/'} className={`${navClass} top-0 left-0`}>
         {isEngineering ? 'andy wang engineering' : 'andy wang'}
         {(pathname === '/art' || pathname === '/engineering') && <Dot />}
       </Link>
       {isEngineering ? (
-        <span className="absolute text-4xl leading-none p-[3px] top-0 right-0 line-through cursor-default select-none">resume</span>
+        <span className="absolute z-20 text-4xl leading-none p-[3px] top-0 right-0 line-through cursor-default select-none">resume</span>
       ) : (
         <Link to="/art/works" className={`${navClass} top-0 right-0`}>
           {pathname === '/art/works' && <Dot />}
