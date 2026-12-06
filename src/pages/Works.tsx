@@ -65,7 +65,10 @@ export default function Works() {
               ))}
             </div>
             <div className="flex items-baseline justify-between gap-4 border-t-8 border-black px-3 py-2">
-              <span className="text-lg leading-tight">{open.title}</span>
+              <span className="text-lg leading-tight">
+                {open.title}
+                {open.year && ` (${open.year})`}
+              </span>
               {open.url && (
                 <a
                   href={open.url}

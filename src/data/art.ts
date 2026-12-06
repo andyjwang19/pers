@@ -9,6 +9,13 @@ export type ArtWork = {
 
 export const artWorks: ArtWork[] = [
   {
+    title: 'Tug of War',
+    year: '2024',
+    medium: 'Performance',
+    images: ['tugofwar1.jpg', 'tugofwar2.jpg', 'tugofwar3.jpg', 'tugofwar4.jpg'],
+    description: 'Rope, scissors, cloth.',
+  },
+  {
     title: 'Process',
     year: '2023',
     medium: 'Oil paint on canvas',
